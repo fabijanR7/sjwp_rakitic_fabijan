@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kartica proizvoda</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 40px;
+        background-color: #eef2f7;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      /* Glavna kartica */
+      .kartica {
+        width: 680px;
+        background-color: #ffffff;
+        border-radius: 18px;
+        padding: 24px 32px;
+        margin: 0 auto;
+      }
+
+      /* Kvadratni div okvir za sliku */
+      .okvir-slike {
+        float: left;
+        width: 160px;
+        height: 160px;
+        padding: 16px;
+        margin-right: 32px;
+        margin-bottom: 12px;
+        border-radius: 14px;
+      }
+
+      .okvir-slike img {
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Desni dio s tekstom, cijenom i gumbom */
+      .sadrzaj {
+        padding-top: 6px;
+        padding-right: 12px;
+        margin-left: 292px; /* pomak desno pored kvadratnog diva (260px širina + 32px margin-right) */
+      }
+
+      .naslov {
+        margin: 0 0 14px 0;
+        padding: 0;
+        font-size: 28px;
+        font-weight: 700;
+        color: #0f172a;
+      }
+
+      .opis {
+        margin: 0 0 22px 0;
+        padding: 0;
+        font-size: 16px;
+        line-height: 1.5;
+        color: #1e293b;
+      }
+
+      .cijena {
+        margin: 0 0 20px 0;
+        padding: 0;
+        font-size: 32px;
+        font-weight: 800;
+        color: #0066cc;
+      }
+
+      .gumb {
+        margin: 0;
+        padding: 12px 26px;
+        background-color: #0066cc;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 600;
+        border-radius: 8px;
+      }
+
+      .gumb:hover {
+        background-color: #0052a3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="kartica">
+      <!-- Kvadratni div za sliku -->
+      <div class="okvir-slike">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5j_GUYfoi8arNYuap5RX5nmP03wbEAlkohVJyrx_yew&s"
+          alt="Prijenosno računalo"
+        />
+      </div>
+
+      <!-- Tekst, cijena i gumb -->
+      <div class="sadrzaj">
+        <h2 class="naslov">Prijenosno računalo</h2>
+        <p class="opis">
+          Moćan i pouzdan laptop za posao, školu i zabavu. Idealan izbor za sve
+          koji žele performanse i mobilnost.
+        </p>
+        <div class="cijena">699 €</div>
+        <a href="#" class="gumb">Saznaj više</a>
+      </div>
+    </div>
+  </body>
+</html>
